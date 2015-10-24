@@ -1,0 +1,1 @@
+Spiegazione su come integrare la carta operatore
